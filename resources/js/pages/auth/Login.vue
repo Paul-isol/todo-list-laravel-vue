@@ -61,7 +61,7 @@ defineProps<{
                         <TextLink
                             v-if="canResetPassword"
                             :href="request()"
-                            class="text-sm"
+                            class="text-sm text-white"
                             :tabindex="5"
                         >
                             Forgot password?
@@ -103,7 +103,7 @@ defineProps<{
                 v-if="canRegister"
             >
                 Don't have an account?
-                <TextLink :href="register()" :tabindex="5">Sign up</TextLink>
+                <TextLink :href="register()" :tabindex="5" class="text-white">Sign up</TextLink>
             </div>
         </Form>
     </AuthBase>
